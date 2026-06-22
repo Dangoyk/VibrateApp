@@ -1,6 +1,8 @@
 import SwiftUI
 import AudioToolbox
 
+let appVersion = "1.0.0"
+
 struct ContentView: View {
     @State private var isRepeating = false
     @State private var repeatTimer: Timer?
@@ -78,6 +80,9 @@ struct ContentView: View {
                     }
 
                     Spacer(minLength: 20)
+                    Text("v\(appVersion)")
+                        .font(.footnote)
+                        .foregroundColor(.secondary)
                 }
                 .padding()
             }
